@@ -170,7 +170,7 @@ cloudguard/
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/antar19lina/Cloud-pentesting-automation.git
+[git clone https://github.com/antar19lina/Cloud-pentesting-automation.git](https://github.com/antar19lina/CloudGaurd.git)
 cd Cloud-pentesting-automation
 ```
 
